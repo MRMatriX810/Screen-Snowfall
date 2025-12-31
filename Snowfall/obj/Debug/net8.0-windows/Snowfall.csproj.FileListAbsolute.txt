@@ -1,0 +1,16 @@
+C:\Users\egor-\source\repos\Snowfall\Snowfall\bin\Debug\net8.0-windows\Snowfall.exe
+C:\Users\egor-\source\repos\Snowfall\Snowfall\bin\Debug\net8.0-windows\Snowfall.deps.json
+C:\Users\egor-\source\repos\Snowfall\Snowfall\bin\Debug\net8.0-windows\Snowfall.runtimeconfig.json
+C:\Users\egor-\source\repos\Snowfall\Snowfall\bin\Debug\net8.0-windows\Snowfall.dll
+C:\Users\egor-\source\repos\Snowfall\Snowfall\bin\Debug\net8.0-windows\Snowfall.pdb
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\Snowfall.csproj.GenerateResource.cache
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\Snowfall.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\Snowfall.AssemblyInfoInputs.cache
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\Snowfall.AssemblyInfo.cs
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\Snowfall.csproj.CoreCompileInputs.cache
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\Snowfall.dll
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\refint\Snowfall.dll
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\Snowfall.pdb
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\Snowfall.genruntimeconfig.cache
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\ref\Snowfall.dll
+C:\Users\egor-\source\repos\Snowfall\Snowfall\obj\Debug\net8.0-windows\Snowfall.Form1.resources
